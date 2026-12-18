@@ -1,49 +1,41 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#9d1d2b">
-  <title>Brinkmann | Intern Taskbook</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#9d1d2b">
+  <title>Brinkmann | Intern Taskbook</title><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand"><div class="brand-mark">B</div><div><strong>BRINKMANN CONSTRUCTORS</strong><span>Construction Intern Development & Qualification</span></div></div>
-    <div class="top-actions"><button id="exportBtn" class="btn btn-outline">Export progress</button><button id="printBtn" class="btn btn-primary">Print task</button></div>
-  </header>
-  <main class="shell">
-    <aside class="sidebar">
-      <div class="side-heading"><span>PROGRAM TASKBOOK</span><span class="pill">35 TASKS</span></div>
-      <div class="progress-card">
-        <div class="progress-line"><span>Overall progress</span><strong id="overallText">0 / 35 approved</strong></div>
-        <div class="progress-track"><div id="overallBar" class="progress-fill"></div></div>
-        <div class="muted small" id="overallPercent">0% complete</div>
-      </div>
-      <nav id="categoryNav"></nav>
-      <div class="sidebar-foot">Selected-task edition · Summer program</div>
-    </aside>
-    <section class="content">
+  <section id="loginScreen" class="login-screen">
+    <div class="login-card">
+      <div class="brand login-brand"><div class="brand-mark">B</div><div><strong>BRINKMANN CONSTRUCTORS</strong><span>Construction Intern Development & Qualification</span></div></div>
+      <h1>Taskbook sign in</h1><p class="muted">Sign in with your assigned program role.</p>
+      <form id="loginForm">
+        <label for="username">Username</label><input id="username" autocomplete="username" required placeholder="Enter username">
+        <label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required placeholder="Enter password">
+        <button class="btn btn-primary btn-block" type="submit">Sign in</button><p id="loginError" class="error-text" aria-live="polite"></p>
+      </form>
+      <div class="demo-credentials"><strong>Sample testing accounts</strong><div><b>Intern:</b> intern1 / Intern2026!</div><div><b>Qualified User:</b> qualified1 / Qualified2026!</div><div><b>Administrator:</b> admin / Admin2026!</div></div>
+      <p class="security-warning"><strong>Prototype notice:</strong> These sample logins demonstrate the interface only. GitHub Pages cannot securely enforce roles or protect company records. Do not use these credentials or this prototype for production records.</p>
+    </div>
+  </section>
+
+  <div id="app" class="hidden">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">B</div><div><strong>BRINKMANN CONSTRUCTORS</strong><span>Construction Intern Development & Qualification</span></div></div>
+      <div class="top-actions"><span id="userBadge" class="role-badge"></span><button id="exportBtn" class="btn btn-outline">Export progress</button><button id="printBtn" class="btn btn-outline">Print task</button><button id="logoutBtn" class="btn btn-primary">Sign out</button></div>
+    </header>
+    <main class="content">
       <div id="dashboard" class="dashboard">
-        <div class="eyebrow">INTERN DEVELOPMENT PROGRAM</div>
-        <h1>Build your construction experience.</h1>
-        <p class="lead">Work through the selected qualification tasks, complete practical exercises, and obtain evaluator approval as you develop a well-rounded understanding of general contracting.</p>
-        <div class="stat-grid">
-          <div class="stat"><strong id="statTasks">35</strong><span>Selected tasks</span></div>
-          <div class="stat"><strong id="statApproved">0</strong><span>Approved</span></div>
-          <div class="stat"><strong id="statSubmitted">0</strong><span>Awaiting review</span></div>
-          <div class="stat"><strong>7</strong><span>Categories</span></div>
-        </div>
-        <div class="section-head"><div><div class="eyebrow">YOUR PROGRAM</div><h2>Task categories</h2></div><span class="muted small">Select a category or task to begin</span></div>
-        <div id="categoryCards" class="category-grid"></div>
+        <div class="eyebrow">INTERN DEVELOPMENT PROGRAM</div><h1>Build your construction experience.</h1>
+        <p class="lead">Review the selected qualification tasks and supporting materials. Qualified Users provide task evaluations and approvals.</p>
+        <div class="stat-grid"><div class="stat"><strong id="statTasks">35</strong><span>Selected tasks</span></div><div class="stat"><strong id="statApproved">0</strong><span>Qualified / Approved</span></div><div class="stat"><strong id="statIncomplete">35</strong><span>Not yet approved</span></div><div class="stat"><strong>7</strong><span>Categories</span></div></div>
+        <div class="section-head"><div><div class="eyebrow">YOUR PROGRAM</div><h2>Task categories</h2></div><span class="muted small">Select a category to expand its tasks</span></div>
+        <div id="categoryList" class="category-list"></div>
         <div class="notice"><strong>Qualification boundary</strong><p id="boundaryText"></p></div>
       </div>
       <div id="taskView" class="task-view hidden">
-        <button id="backBtn" class="back-link">← Program overview</button>
-        <div class="task-heading">
-          <div><div class="eyebrow" id="taskCategory"></div><h1 id="taskTitle"></h1><p class="muted" id="taskId"></p></div>
-          <span id="taskStatus" class="status status-not-started">Not Started</span>
-        </div>
+        <button id="backBtn" class="back-link">← Back to task categories</button>
+        <div class="task-heading"><div><div class="eyebrow" id="taskCategory"></div><h1 id="taskTitle"></h1><p class="muted" id="taskId"></p></div><span id="taskStatus" class="status status-not-started">Not Started</span></div>
         <div class="task-layout">
           <article class="task-main">
             <section class="detail-section"><h3>Objective</h3><p id="objective"></p></section>
@@ -53,37 +45,22 @@
             <section class="detail-section"><h3>Practical exercise</h3><p id="exercise"></p></section>
             <section class="detail-section"><h3>Submission requirements</h3><p id="submission"></p></section>
             <section class="detail-section"><h3>Evaluation criteria</h3><ul id="criteria"></ul></section>
+            <section class="detail-section attachment-section"><h3>Applicable attachments</h3><p class="muted small">Supporting forms, examples, reference materials, and task-specific documents.</p><ul id="attachmentsList" class="attachments-list"></ul><p id="noAttachments" class="muted small">No attachments have been added to this task.</p>
+              <div id="attachmentEditor" class="attachment-editor hidden"><label for="attachmentName">Attachment name</label><input id="attachmentName" placeholder="e.g. Sample RFI Form"><label for="attachmentUrl">Attachment URL</label><input id="attachmentUrl" type="url" placeholder="https://... or company-approved shared link"><label for="attachmentDescription">Description (optional)</label><input id="attachmentDescription" placeholder="What this document is used for"><button id="addAttachmentBtn" class="btn btn-primary">Add attachment</button></div>
+            </section>
+            <section id="taskContentEditor" class="detail-section admin-editor hidden"><h3>Administrator task content editor</h3><p class="muted small">Changes are saved in this browser's local storage in this prototype.</p>
+              <label for="editObjective">Objective</label><textarea id="editObjective" rows="3"></textarea><label for="editPersonnel">Qualified personnel</label><textarea id="editPersonnel" rows="2"></textarea><label for="editQuestions">Discussion questions (one per line)</label><textarea id="editQuestions" rows="4"></textarea><label for="editReferences">Reference documents (one per line)</label><textarea id="editReferences" rows="4"></textarea><label for="editExercise">Practical exercise</label><textarea id="editExercise" rows="3"></textarea><label for="editSubmission">Submission requirements</label><textarea id="editSubmission" rows="3"></textarea><label for="editCriteria">Evaluation criteria (one per line)</label><textarea id="editCriteria" rows="4"></textarea><button id="saveTaskContentBtn" class="btn btn-primary">Save task content</button>
+            </section>
             <div id="safetyNote" class="notice hidden"></div>
           </article>
-          <aside class="task-aside">
-            <div class="panel">
-              <h3>Qualification record</h3>
-              <label for="statusSelect">Task status</label>
-              <select id="statusSelect">
-                <option>Not Started</option><option>In Progress</option><option>Submitted</option><option>Qualified / Approved</option><option>Additional Training Required</option><option>Not Evaluated</option>
-              </select>
-              <label for="participantName">Participant name</label><input id="participantName" placeholder="Intern name">
-              <label for="evaluatorName">Evaluator name</label><input id="evaluatorName" placeholder="Qualified evaluator">
-              <label for="evaluatorRole">Evaluator title / qualification</label><input id="evaluatorRole" placeholder="e.g. Project Manager">
-              <label for="participantNotes">Participant submission / notes</label><textarea id="participantNotes" rows="4" placeholder="Describe the work completed or link to a company-approved file location."></textarea>
-              <label for="evaluatorComments">Evaluator comments / revisions</label><textarea id="evaluatorComments" rows="4" placeholder="Evaluator feedback and required revisions."></textarea>
-              <div class="attest">
-                <label class="check"><input type="checkbox" id="participantAttest"> <span>Participant attestation completed</span></label>
-                <p id="participantAttestText"></p>
-              </div>
-              <div class="attest">
-                <label class="check"><input type="checkbox" id="evaluatorAttest"> <span>Evaluator approval / review completed</span></label>
-                <p id="evaluatorAttestText"></p>
-              </div>
-              <button id="saveBtn" class="btn btn-primary btn-block">Save qualification record</button>
-              <p class="tiny muted">This starter version stores records in this browser only. Do not enter confidential project or personal information.</p>
-            </div>
-          </aside>
+          <aside class="task-aside"><div class="panel"><h3>Qualification record</h3><div id="readOnlyRecord" class="read-only-note">Intern access is view-only. Intern accounts cannot edit records or sign off on tasks.</div>
+            <div id="evaluatorControls" class="hidden"><label for="statusSelect">Evaluation outcome</label><select id="statusSelect"><option>Not Evaluated</option><option>Qualified / Approved</option><option>Additional Training Required</option></select><label for="evaluatorName">Qualified User name</label><input id="evaluatorName" placeholder="Qualified User name"><label for="evaluatorRole">Title / qualification</label><input id="evaluatorRole" placeholder="e.g. Project Manager"><label for="evaluatorComments">Evaluator comments / required follow-up</label><textarea id="evaluatorComments" rows="5" placeholder="Document evaluation, feedback, or additional training required."></textarea><label class="check evaluator-check"><input type="checkbox" id="evaluatorAttest"><span>I confirm I am qualified to evaluate this task and have completed the review.</span></label><button id="saveRecordBtn" class="btn btn-primary btn-block">Save evaluation / sign-off</button></div>
+            <div id="adminRecordControls" class="hidden"><label for="adminStatusSelect">Task status</label><select id="adminStatusSelect"><option>Not Started</option><option>In Progress</option><option>Submitted</option><option>Qualified / Approved</option><option>Additional Training Required</option><option>Not Evaluated</option></select><label for="adminParticipantName">Participant name</label><input id="adminParticipantName" placeholder="Intern name"><label for="adminEvaluatorName">Evaluator name</label><input id="adminEvaluatorName" placeholder="Qualified User name"><label for="adminEvaluatorRole">Evaluator title / qualification</label><input id="adminEvaluatorRole" placeholder="e.g. Project Manager"><label for="adminEvaluatorComments">Evaluator comments</label><textarea id="adminEvaluatorComments" rows="4"></textarea><label class="check evaluator-check"><input type="checkbox" id="adminEvaluatorAttest"><span>Evaluator approval / review completed</span></label><button id="saveAdminRecordBtn" class="btn btn-primary btn-block">Save record (administrator)</button></div>
+            <p class="tiny muted">Prototype data is stored in this browser only. Do not enter confidential project or personal information.</p>
+          </div></aside>
         </div>
       </div>
-    </section>
-  </main>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="app.js"></script>
-</body>
-</html>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div><script src="app.js"></script>
+</body></html>

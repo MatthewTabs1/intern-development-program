@@ -6,37 +6,37 @@
     {
       "code": "01",
       "name": "Project Management & Administration",
-      "taskCount": 5
+      "taskCount": 2
     },
     {
       "code": "02",
       "name": "Preconstruction & Estimating",
-      "taskCount": 5
+      "taskCount": 2
     },
     {
       "code": "03",
       "name": "Subcontractor Procurement & Contract Administration",
-      "taskCount": 5
+      "taskCount": 2
     },
     {
       "code": "05",
       "name": "Superintendent & Field Operations",
-      "taskCount": 5
+      "taskCount": 2
     },
     {
       "code": "06",
       "name": "Safety & Risk Management",
-      "taskCount": 5
+      "taskCount": 2
     },
     {
       "code": "07",
       "name": "Financial Management & Business Operations",
-      "taskCount": 5
+      "taskCount": 2
     },
     {
       "code": "08",
       "name": "Leadership & Professional Development",
-      "taskCount": 5
+      "taskCount": 2
     }
   ],
   "tasks": [

@@ -1,82 +1,57 @@
-let DATA, selectedTask = null;
-const STORAGE_KEY = "brinkmann-intern-taskbook-v1";
-let records = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+let DATA, selectedTask = null, currentUser = null;
+const STORAGE_KEY = "brinkmann-intern-taskbook-v2", TASKS_KEY = "brinkmann-intern-taskbook-task-edits-v1";
+const USERS = [
+  {username:"intern1",password:"Intern2026!",role:"intern",display:"Sample Intern"},
+  {username:"qualified1",password:"Qualified2026!",role:"qualified",display:"Sample Qualified User"},
+  {username:"admin",password:"Admin2026!",role:"admin",display:"Sample Administrator"}
+];
+let records = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"), taskEdits = JSON.parse(localStorage.getItem(TASKS_KEY) || "{}");
 const $ = id => document.getElementById(id);
-const statusClass = s => "status-" + (s || "Not Started").toLowerCase().replaceAll(/[^a-z0-9]+/g,"-").replace(/-$/,"");
-function saveAll(){localStorage.setItem(STORAGE_KEY,JSON.stringify(records));renderProgress();}
+const statusClass = s => "status-" + (s || "Not Started").toLowerCase().replaceAll(/[^a-z0-9]+/g,"-").replace(/-$/g,"");
+const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function canEvaluate(){return currentUser?.role==="qualified";}
+function isAdmin(){return currentUser?.role==="admin";}
+function isIntern(){return currentUser?.role==="intern";}
 function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200);}
-function recordFor(id){return records[id] || {status:"Not Started",participantName:"",evaluatorName:"",evaluatorRole:"",participantNotes:"",evaluatorComments:"",participantAttest:false,evaluatorAttest:false};}
+function recordFor(id){return records[id] || {status:"Not Started",participantName:"",evaluatorName:"",evaluatorRole:"",evaluatorComments:"",evaluatorAttest:false,attachments:[]};}
+function taskFor(id){return {...DATA.tasks.find(t=>t.id===id),...(taskEdits[id]||{})};}
+function saveAll(){localStorage.setItem(STORAGE_KEY,JSON.stringify(records));renderProgress();}
+function saveTaskEdits(){localStorage.setItem(TASKS_KEY,JSON.stringify(taskEdits));}
 function approvedCount(){return DATA.tasks.filter(t=>recordFor(t.id).status==="Qualified / Approved").length;}
 function renderProgress(){
- const approved=approvedCount(), submitted=DATA.tasks.filter(t=>recordFor(t.id).status==="Submitted").length, pct=Math.round(approved/DATA.tasks.length*100);
- $("overallText").textContent=`${approved} / ${DATA.tasks.length} approved`; $("overallBar").style.width=pct+"%"; $("overallPercent").textContent=pct+"% approved";
- $("statApproved").textContent=approved; $("statSubmitted").textContent=submitted;
- document.querySelectorAll("[data-category-progress]").forEach(el=>{
-  const code=el.dataset.categoryProgress, group=DATA.tasks.filter(t=>t.categoryCode===code), n=group.filter(t=>recordFor(t.id).status==="Qualified / Approved").length;
-  el.querySelector(".mini-track span").style.width=(n/group.length*100)+"%";
-  el.querySelector(".progress-label").textContent=`${n}/${group.length} approved`;
- });
+ const approved=approvedCount(), pct=Math.round(approved/DATA.tasks.length*100);
+ $("statApproved").textContent=approved;$("statIncomplete").textContent=DATA.tasks.length-approved;
+ document.querySelectorAll("[data-category-progress]").forEach(el=>{const code=el.dataset.categoryProgress,group=DATA.tasks.filter(t=>t.categoryCode===code),n=group.filter(t=>recordFor(t.id).status==="Qualified / Approved").length;el.querySelector(".progress-label").textContent=`${n}/${group.length} approved`;el.querySelector(".mini-track span").style.width=(n/group.length*100)+"%";});
 }
-function renderNav(){
- $("categoryNav").innerHTML=DATA.categories.map(c=>`<button class="nav-category" data-code="${c.code}"><span class="nav-number">${c.code}</span><span class="nav-name">${c.name}</span><span class="nav-count">${c.taskCount}</span></button>`).join("");
- document.querySelectorAll(".nav-category").forEach(b=>b.addEventListener("click",()=>showCategory(b.dataset.code)));
+function statusMarkup(status){const approved=status==="Qualified / Approved";return `<span class="status ${approved?"status-approved":"status-incomplete"}">${esc(status||"Not Started")}</span>`;}
+function renderCategories(){
+ $("categoryList").innerHTML=DATA.categories.map(c=>{const tasks=DATA.tasks.filter(t=>t.categoryCode===c.code),approved=tasks.filter(t=>recordFor(t.id).status==="Qualified / Approved").length;return `<section class="category-accordion" data-category="${c.code}"><button class="category-toggle" aria-expanded="false" data-toggle="${c.code}"><span class="category-number">${c.code}</span><span class="category-info"><strong>${esc(c.name)}</strong><small>${tasks.length} tasks · ${approved}/${tasks.length} approved</small></span><span class="mini-track"><span style="width:${approved/tasks.length*100}%"></span></span><span class="chevron">▾</span></button><div class="category-tasks hidden" id="category-tasks-${c.code}">${tasks.map(t=>{const s=recordFor(t.id).status;return `<button class="task-row" data-task="${t.id}"><span class="task-id">${t.id}</span><span class="task-name">${esc(t.title)}</span>${statusMarkup(s)}<span class="row-arrow">›</span></button>`;}).join("")}</div></section>`;}).join("");
+ document.querySelectorAll("[data-toggle]").forEach(b=>b.addEventListener("click",()=>{const panel=$("category-tasks-"+b.dataset.toggle),open=panel.classList.contains("hidden");panel.classList.toggle("hidden");b.setAttribute("aria-expanded",String(open));b.querySelector(".chevron").textContent=open?"▴":"▾";}));
+ document.querySelectorAll("[data-task]").forEach(b=>b.addEventListener("click",()=>openTask(b.dataset.task)));renderProgress();
 }
-function renderCards(){
- $("categoryCards").innerHTML=DATA.categories.map(c=>`<button class="category-card" data-category-progress="${c.code}"><div class="card-top"><span class="category-code">CATEGORY ${c.code}</span><span class="muted small progress-label">0/${c.taskCount} approved</span></div><h3>${c.name}</h3><p>${c.taskCount} qualification tasks</p><div class="mini-track"><span></span></div></button>`).join("");
- document.querySelectorAll(".category-card").forEach(b=>b.addEventListener("click",()=>showCategory(b.dataset.categoryProgress)));
- renderProgress();
-}
-function showDashboard(){
- renderCards();
- $("dashboard").classList.remove("hidden"); $("taskView").classList.add("hidden");
- $("categoryNav").querySelectorAll("button").forEach(b=>b.classList.remove("active"));
-}
-function showCategory(code){
- const c=DATA.categories.find(x=>x.code===code), tasks=DATA.tasks.filter(t=>t.categoryCode===code);
- $("dashboard").classList.remove("hidden"); $("taskView").classList.add("hidden");
- $("categoryCards").innerHTML=`<div class="eyebrow">CATEGORY ${c.code}</div><h2>${c.name}</h2><p class="muted">Select a task to review its requirements and complete its qualification record.</p><div class="task-list">${tasks.map(t=>`<button data-task="${t.id}"><span class="task-id">${t.id}</span><span class="task-name">${t.title}</span><span class="status ${statusClass(recordFor(t.id).status)}">${recordFor(t.id).status}</span></button>`).join("")}</div>`;
- document.querySelectorAll("[data-task]").forEach(b=>b.addEventListener("click",()=>openTask(b.dataset.task)));
- $("categoryNav").querySelectorAll("button").forEach(b=>b.classList.toggle("active",b.dataset.code===code));
-}
-function fillList(id,items){$(id).innerHTML=items.map(x=>`<li>${x}</li>`).join("");}
+function showDashboard(){ $("dashboard").classList.remove("hidden");$("taskView").classList.add("hidden");renderCategories(); }
+function fillList(id,items){$(id).innerHTML=(items||[]).map(x=>`<li>${esc(x)}</li>`).join("");}
 function openTask(id){
- selectedTask=DATA.tasks.find(t=>t.id===id); const r=recordFor(id);
- $("dashboard").classList.add("hidden"); $("taskView").classList.remove("hidden");
- $("taskCategory").textContent=`CATEGORY ${selectedTask.categoryCode} · ${selectedTask.category}`;
- $("taskTitle").textContent=selectedTask.title; $("taskId").textContent=`Task ${selectedTask.id}`;
- $("objective").textContent=selectedTask.objective; $("personnel").textContent=selectedTask.qualifiedPersonnel;
- fillList("questions",selectedTask.discussionQuestions); fillList("references",selectedTask.referenceDocuments);
- $("exercise").textContent=selectedTask.practicalExercise; $("submission").textContent=selectedTask.submissionRequirements;
- fillList("criteria",selectedTask.evaluationCriteria);
- $("safetyNote").classList.toggle("hidden",!selectedTask.safetyNote);
- $("safetyNote").innerHTML=selectedTask.safetyNote?`<strong>Safety qualification boundary</strong><p>${selectedTask.safetyNote}</p>`:"";
- $("participantAttestText").textContent=selectedTask.participantAttestation;
- $("evaluatorAttestText").textContent=selectedTask.evaluatorAttestation;
- $("statusSelect").value=r.status; $("participantName").value=r.participantName; $("evaluatorName").value=r.evaluatorName;
- $("evaluatorRole").value=r.evaluatorRole; $("participantNotes").value=r.participantNotes; $("evaluatorComments").value=r.evaluatorComments;
- $("participantAttest").checked=r.participantAttest; $("evaluatorAttest").checked=r.evaluatorAttest;
- updateStatusPill(r.status);
+ selectedTask=taskFor(id);const r=recordFor(id);
+ $("dashboard").classList.add("hidden");$("taskView").classList.remove("hidden");
+ $("taskCategory").textContent=`CATEGORY ${selectedTask.categoryCode} · ${selectedTask.category}`;$("taskTitle").textContent=selectedTask.title;$("taskId").textContent=`Task ${selectedTask.id}`;
+ $("objective").textContent=selectedTask.objective;$("personnel").textContent=selectedTask.qualifiedPersonnel;fillList("questions",selectedTask.discussionQuestions);fillList("references",selectedTask.referenceDocuments);$("exercise").textContent=selectedTask.practicalExercise;$("submission").textContent=selectedTask.submissionRequirements;fillList("criteria",selectedTask.evaluationCriteria);
+ $("safetyNote").classList.toggle("hidden",!selectedTask.safetyNote);$("safetyNote").innerHTML=selectedTask.safetyNote?`<strong>Safety qualification boundary</strong><p>${esc(selectedTask.safetyNote)}</p>`:"";
+ $("readOnlyRecord").classList.toggle("hidden",!isIntern());$("evaluatorControls").classList.toggle("hidden",!canEvaluate());$("adminRecordControls").classList.toggle("hidden",!isAdmin());$("taskContentEditor").classList.toggle("hidden",!isAdmin());$("attachmentEditor").classList.toggle("hidden",!isAdmin());
+ $("statusSelect").value=r.status==="Qualified / Approved"||r.status==="Additional Training Required"?r.status:"Not Evaluated";$("evaluatorName").value=r.evaluatorName||"";$("evaluatorRole").value=r.evaluatorRole||"";$("evaluatorComments").value=r.evaluatorComments||"";$("evaluatorAttest").checked=!!r.evaluatorAttest;
+ $("adminStatusSelect").value=r.status;$("adminParticipantName").value=r.participantName||"";$("adminEvaluatorName").value=r.evaluatorName||"";$("adminEvaluatorRole").value=r.evaluatorRole||"";$("adminEvaluatorComments").value=r.evaluatorComments||"";$("adminEvaluatorAttest").checked=!!r.evaluatorAttest;
+ renderAttachments();if(isAdmin())populateTaskEditor();updateStatusPill(r.status);
 }
-function updateStatusPill(s){$("taskStatus").textContent=s;$("taskStatus").className="status "+statusClass(s);}
-function saveRecord(){
- if(!selectedTask)return;
- const status=$("statusSelect").value, participantAttest=$("participantAttest").checked, evaluatorAttest=$("evaluatorAttest").checked;
- if(status==="Qualified / Approved" && (!participantAttest||!evaluatorAttest)){toast("Approval requires both attestations.");return;}
- records[selectedTask.id]={status,participantName:$("participantName").value,evaluatorName:$("evaluatorName").value,evaluatorRole:$("evaluatorRole").value,participantNotes:$("participantNotes").value,evaluatorComments:$("evaluatorComments").value,participantAttest,evaluatorAttest,updatedAt:new Date().toISOString()};
- saveAll();updateStatusPill(status);toast("Qualification record saved in this browser.");
-}
-function exportProgress(){
- const payload={program:DATA.programTitle,exportedAt:new Date().toISOString(),records};
- const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");
- a.href=url;a.download="brinkmann-intern-taskbook-progress.json";a.click();URL.revokeObjectURL(url);
-}
-async function init(){
- const res=await fetch("tasks.json");DATA=await res.json();
- $("boundaryText").textContent=DATA.qualificationBoundary;
- $("statTasks").textContent=DATA.tasks.length;
- renderNav();renderCards();showDashboard();
- $("backBtn").addEventListener("click",showDashboard);$("saveBtn").addEventListener("click",saveRecord);
- $("statusSelect").addEventListener("change",e=>updateStatusPill(e.target.value));
- $("exportBtn").addEventListener("click",exportProgress);$("printBtn").addEventListener("click",()=>window.print());
-}
-init().catch(err=>{document.querySelector(".content").innerHTML="<h1>Unable to load taskbook</h1><p>Run this site from a local web server or GitHub Pages so tasks.json can be loaded.</p>";console.error(err);});
+function updateStatusPill(s){$("taskStatus").textContent=s;$("taskStatus").className="status "+(s==="Qualified / Approved"?"status-approved":"status-incomplete");}
+function renderAttachments(){const items=selectedTask.attachments||[];$("attachmentsList").innerHTML=items.map((a,i)=>`<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name||"Open attachment")}</a>${a.description?`<span>${esc(a.description)}</span>`:""}${isAdmin()?` <button class="remove-attachment" data-remove-attachment="${i}" title="Remove attachment">Remove</button>`:""}</li>`).join("");$("noAttachments").classList.toggle("hidden",items.length>0);document.querySelectorAll("[data-remove-attachment]").forEach(b=>b.addEventListener("click",()=>removeAttachment(Number(b.dataset.removeAttachment))));}
+function addAttachment(){const name=$("attachmentName").value.trim(),url=$("attachmentUrl").value.trim(),description=$("attachmentDescription").value.trim();if(!name||!url){toast("Enter an attachment name and URL.");return;}try{new URL(url);}catch{toast("Enter a valid full URL.");return;}const updated=[...(selectedTask.attachments||[]),{name,url,description}];taskEdits[selectedTask.id]={...(taskEdits[selectedTask.id]||{}),attachments:updated};saveTaskEdits();selectedTask=taskFor(selectedTask.id);$("attachmentName").value="";$("attachmentUrl").value="";$("attachmentDescription").value="";renderAttachments();toast("Attachment link added.");}
+function removeAttachment(index){const updated=[...(selectedTask.attachments||[])];updated.splice(index,1);taskEdits[selectedTask.id]={...(taskEdits[selectedTask.id]||{}),attachments:updated};saveTaskEdits();selectedTask=taskFor(selectedTask.id);renderAttachments();toast("Attachment removed.");}
+function populateTaskEditor(){const t=selectedTask;$("editObjective").value=t.objective||"";$("editPersonnel").value=t.qualifiedPersonnel||"";$("editQuestions").value=(t.discussionQuestions||[]).join("\n");$("editReferences").value=(t.referenceDocuments||[]).join("\n");$("editExercise").value=t.practicalExercise||"";$("editSubmission").value=t.submissionRequirements||"";$("editCriteria").value=(t.evaluationCriteria||[]).join("\n");}
+function saveTaskContent(){if(!isAdmin())return;taskEdits[selectedTask.id]={...(taskEdits[selectedTask.id]||{}),objective:$("editObjective").value.trim(),qualifiedPersonnel:$("editPersonnel").value.trim(),discussionQuestions:$("editQuestions").value.split("\n").map(x=>x.trim()).filter(Boolean),referenceDocuments:$("editReferences").value.split("\n").map(x=>x.trim()).filter(Boolean),practicalExercise:$("editExercise").value.trim(),submissionRequirements:$("editSubmission").value.trim(),evaluationCriteria:$("editCriteria").value.split("\n").map(x=>x.trim()).filter(Boolean)};saveTaskEdits();selectedTask=taskFor(selectedTask.id);openTask(selectedTask.id);toast("Task content saved.");}
+function saveEvaluation(){if(!canEvaluate())return;const status=$("statusSelect").value,evaluatorAttest=$("evaluatorAttest").checked,evaluatorName=$("evaluatorName").value.trim();if(status==="Qualified / Approved"&&(!evaluatorAttest||!evaluatorName)){toast("Approval requires evaluator name and sign-off attestation.");return;}records[selectedTask.id]={...recordFor(selectedTask.id),status,evaluatorName,evaluatorRole:$("evaluatorRole").value.trim(),evaluatorComments:$("evaluatorComments").value.trim(),evaluatorAttest,updatedAt:new Date().toISOString(),updatedBy:currentUser.username};saveAll();updateStatusPill(status);toast("Evaluation saved.");}
+function saveAdminRecord(){if(!isAdmin())return;const status=$("adminStatusSelect").value,evaluatorAttest=$("adminEvaluatorAttest").checked;if(status==="Qualified / Approved"&&(!evaluatorAttest||!$("adminEvaluatorName").value.trim())){toast("Approval requires evaluator name and sign-off attestation.");return;}records[selectedTask.id]={...recordFor(selectedTask.id),status,participantName:$("adminParticipantName").value.trim(),evaluatorName:$("adminEvaluatorName").value.trim(),evaluatorRole:$("adminEvaluatorRole").value.trim(),evaluatorComments:$("adminEvaluatorComments").value.trim(),evaluatorAttest,updatedAt:new Date().toISOString(),updatedBy:currentUser.username};saveAll();updateStatusPill(status);toast("Record saved by administrator.");}
+function exportProgress(){if(!isAdmin()&&!canEvaluate()){toast("Your role cannot export qualification records.");return;}const payload={program:DATA.programTitle,exportedAt:new Date().toISOString(),records,taskEdits};const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="brinkmann-intern-taskbook-export.json";a.click();URL.revokeObjectURL(url);}
+function login(e){e.preventDefault();const username=$("username").value.trim(),password=$("password").value,user=USERS.find(u=>u.username===username&&u.password===password);if(!user){$("loginError").textContent="Username or password is incorrect.";return;}currentUser=user;sessionStorage.setItem("brinkmann-demo-user",user.username);$("loginScreen").classList.add("hidden");$("app").classList.remove("hidden");$("userBadge").textContent=`${user.display} · ${user.role.toUpperCase()}`;$("exportBtn").classList.toggle("hidden",isIntern());showDashboard();}
+function logout(){currentUser=null;sessionStorage.removeItem("brinkmann-demo-user");$("app").classList.add("hidden");$("loginScreen").classList.remove("hidden");$("loginForm").reset();$("loginError").textContent="";}
+async function init(){const res=await fetch("tasks.json");DATA=await res.json();$("boundaryText").textContent=DATA.qualificationBoundary;$("statTasks").textContent=DATA.tasks.length;$("loginForm").addEventListener("submit",login);$("logoutBtn").addEventListener("click",logout);$("backBtn").addEventListener("click",showDashboard);$("saveRecordBtn").addEventListener("click",saveEvaluation);$("saveAdminRecordBtn").addEventListener("click",saveAdminRecord);$("saveTaskContentBtn").addEventListener("click",saveTaskContent);$("addAttachmentBtn").addEventListener("click",addAttachment);$("exportBtn").addEventListener("click",exportProgress);$("printBtn").addEventListener("click",()=>window.print());const remembered=sessionStorage.getItem("brinkmann-demo-user");if(remembered){const user=USERS.find(u=>u.username===remembered);if(user){currentUser=user;$("loginScreen").classList.add("hidden");$("app").classList.remove("hidden");$("userBadge").textContent=`${user.display} · ${user.role.toUpperCase()}`;$("exportBtn").classList.toggle("hidden",isIntern());showDashboard();}}}
+init().catch(err=>{document.querySelector(".login-card").innerHTML="<h1>Unable to load taskbook</h1><p>Run this site from a local web server or GitHub Pages so tasks.json can be loaded.</p>";console.error(err);});
