@@ -1,0 +1,1216 @@
+{
+  "programTitle": "Brinkmann Constructors \u2013 Construction Intern Development & Qualification Program",
+  "edition": "Selected-Task Edition",
+  "duration": "10\u201312 weeks recommended",
+  "categories": [
+    {
+      "code": "01",
+      "name": "Project Management & Administration",
+      "taskCount": 5
+    },
+    {
+      "code": "02",
+      "name": "Preconstruction & Estimating",
+      "taskCount": 5
+    },
+    {
+      "code": "03",
+      "name": "Subcontractor Procurement & Contract Administration",
+      "taskCount": 5
+    },
+    {
+      "code": "05",
+      "name": "Superintendent & Field Operations",
+      "taskCount": 5
+    },
+    {
+      "code": "06",
+      "name": "Safety & Risk Management",
+      "taskCount": 5
+    },
+    {
+      "code": "07",
+      "name": "Financial Management & Business Operations",
+      "taskCount": 5
+    },
+    {
+      "code": "08",
+      "name": "Leadership & Professional Development",
+      "taskCount": 5
+    }
+  ],
+  "tasks": [
+    {
+      "id": "01.1",
+      "categoryCode": "01",
+      "category": "Project Management & Administration",
+      "title": "RFI Development & Creation",
+      "objective": "Understand when an RFI is needed and develop a clear, supported request for design clarification.",
+      "qualifiedPersonnel": "Project Manager, Project Engineer, or Assistant Project Manager.",
+      "discussionQuestions": [
+        "What is the purpose of this process and when is it used?",
+        "Who prepares, reviews, approves, and distributes the information?",
+        "What project records and contract requirements govern the process?",
+        "What common errors, omissions, or change-order risks should be avoided?",
+        "How does this process affect cost, schedule, quality, or communication?"
+      ],
+      "referenceDocuments": [
+        "Project drawings and specifications, as applicable",
+        "Company procedures and templates",
+        "Relevant project logs and prior examples",
+        "Procore project records and workflows, where applicable"
+      ],
+      "practicalExercise": "Draft an RFI from a drawing conflict, missing dimension, unclear specification, or field condition. Include sheet/detail references, supporting exhibits, and potential cost or schedule impacts.",
+      "submissionRequirements": "Draft RFI; supporting marked-up documents; explanation of why clarification is needed; potential impact summary.",
+      "evaluationCriteria": [
+        "Understands the purpose and workflow.",
+        "Uses accurate project information and references.",
+        "Produces clear, complete, professional documentation.",
+        "Recognizes cost, schedule, and contractual implications.",
+        "Understands approval authority and document control."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "01.2",
+      "categoryCode": "01",
+      "category": "Project Management & Administration",
+      "title": "Submittal Development & Processing",
+      "objective": "Understand how submittals are identified, reviewed, tracked, and distributed against contract requirements.",
+      "qualifiedPersonnel": "Project Manager, Project Engineer, or Submittal Coordinator.",
+      "discussionQuestions": [
+        "What is the purpose of this process and when is it used?",
+        "Who prepares, reviews, approves, and distributes the information?",
+        "What project records and contract requirements govern the process?",
+        "What common errors, omissions, or change-order risks should be avoided?",
+        "How does this process affect cost, schedule, quality, or communication?"
+      ],
+      "referenceDocuments": [
+        "Project drawings and specifications, as applicable",
+        "Company procedures and templates",
+        "Relevant project logs and prior examples",
+        "Procore project records and workflows, where applicable"
+      ],
+      "practicalExercise": "Review a specification section, create a submittal register, and review a sample subcontractor submittal for missing information, deviations, and coordination concerns.",
+      "submissionRequirements": "Submittal register; review checklist; deficiencies/deviations list; workflow summary.",
+      "evaluationCriteria": [
+        "Understands the purpose and workflow.",
+        "Uses accurate project information and references.",
+        "Produces clear, complete, professional documentation.",
+        "Recognizes cost, schedule, and contractual implications.",
+        "Understands approval authority and document control."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "01.3",
+      "categoryCode": "01",
+      "category": "Project Management & Administration",
+      "title": "Change Order Pricing Review",
+      "objective": "Evaluate proposed change order pricing, supporting backup, markups, scope, and schedule impacts.",
+      "qualifiedPersonnel": "Project Manager, Senior Project Manager, Project Executive, or Cost Manager.",
+      "discussionQuestions": [
+        "What is the purpose of this process and when is it used?",
+        "Who prepares, reviews, approves, and distributes the information?",
+        "What project records and contract requirements govern the process?",
+        "What common errors, omissions, or change-order risks should be avoided?",
+        "How does this process affect cost, schedule, quality, or communication?"
+      ],
+      "referenceDocuments": [
+        "Project drawings and specifications, as applicable",
+        "Company procedures and templates",
+        "Relevant project logs and prior examples",
+        "Procore project records and workflows, where applicable"
+      ],
+      "practicalExercise": "Review a sample subcontractor change proposal against the original scope; check labor, material, equipment, quantities, markups, and backup.",
+      "submissionRequirements": "Pricing review worksheet; marked-up proposal; missing-backup list; cost/schedule recommendation.",
+      "evaluationCriteria": [
+        "Understands the purpose and workflow.",
+        "Uses accurate project information and references.",
+        "Produces clear, complete, professional documentation.",
+        "Recognizes cost, schedule, and contractual implications.",
+        "Understands approval authority and document control."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "01.4",
+      "categoryCode": "01",
+      "category": "Project Management & Administration",
+      "title": "Project Correspondence",
+      "objective": "Develop professional, accurate, and properly documented project communications.",
+      "qualifiedPersonnel": "Project Manager, Project Executive, Assistant Project Manager, or Project Engineer.",
+      "discussionQuestions": [
+        "What is the purpose of this process and when is it used?",
+        "Who prepares, reviews, approves, and distributes the information?",
+        "What project records and contract requirements govern the process?",
+        "What common errors, omissions, or change-order risks should be avoided?",
+        "How does this process affect cost, schedule, quality, or communication?"
+      ],
+      "referenceDocuments": [
+        "Project drawings and specifications, as applicable",
+        "Company procedures and templates",
+        "Relevant project logs and prior examples",
+        "Procore project records and workflows, where applicable"
+      ],
+      "practicalExercise": "Prepare an email and, if appropriate, a formal letter addressing a missed deadline, incomplete work, or unresolved project issue.",
+      "submissionRequirements": "Draft correspondence; supporting references; communication-method explanation; proposed distribution list.",
+      "evaluationCriteria": [
+        "Understands the purpose and workflow.",
+        "Uses accurate project information and references.",
+        "Produces clear, complete, professional documentation.",
+        "Recognizes cost, schedule, and contractual implications.",
+        "Understands approval authority and document control."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "01.5",
+      "categoryCode": "01",
+      "category": "Project Management & Administration",
+      "title": "Project Management Software (Procore)",
+      "objective": "Navigate Procore and understand document organization, revision control, logs, and project workflows.",
+      "qualifiedPersonnel": "Project Manager, Project Engineer, Procore Administrator, or experienced Procore user.",
+      "discussionQuestions": [
+        "What is the purpose of this process and when is it used?",
+        "Who prepares, reviews, approves, and distributes the information?",
+        "What project records and contract requirements govern the process?",
+        "What common errors, omissions, or change-order risks should be avoided?",
+        "How does this process affect cost, schedule, quality, or communication?"
+      ],
+      "referenceDocuments": [
+        "Project drawings and specifications, as applicable",
+        "Company procedures and templates",
+        "Relevant project logs and prior examples",
+        "Procore project records and workflows, where applicable"
+      ],
+      "practicalExercise": "Locate current drawings, specifications, an RFI, a submittal, meeting minutes, and daily reports; complete a supervised practice entry if authorized.",
+      "submissionRequirements": "Navigation checklist; list of documents located; screenshots if permitted; practice entry or evaluator demonstration.",
+      "evaluationCriteria": [
+        "Understands the purpose and workflow.",
+        "Uses accurate project information and references.",
+        "Produces clear, complete, professional documentation.",
+        "Recognizes cost, schedule, and contractual implications.",
+        "Understands approval authority and document control."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "02.1",
+      "categoryCode": "02",
+      "category": "Preconstruction & Estimating",
+      "title": "Construction Drawing Navigation",
+      "objective": "Navigate a construction drawing set and locate plans, details, notes, revisions, and cross-discipline references.",
+      "qualifiedPersonnel": "Project Manager, Project Engineer, Estimator, Superintendent, or Preconstruction Manager.",
+      "discussionQuestions": [
+        "Where are the governing requirements found in the drawings and specifications?",
+        "How do you identify scope gaps, exclusions, assumptions, and trade interfaces?",
+        "What information must be confirmed before pricing or award?",
+        "How are addenda, clarifications, and revisions incorporated?",
+        "What documentation supports a complete and defensible recommendation?"
+      ],
+      "referenceDocuments": [
+        "Current project drawings and specifications",
+        "Bid packages, proposals, addenda, and GMP clarifications",
+        "Company estimating, buyout, and scope review templates",
+        "Relevant project estimate or bid comparison"
+      ],
+      "practicalExercise": "Locate assigned wall types, structural and architectural conditions, equipment, opening details, notes, and a drawing coordination issue.",
+      "submissionRequirements": "Drawing navigation worksheet; sheet/detail references; marked-up excerpts; discrepancy notes.",
+      "evaluationCriteria": [
+        "Finds and interprets the correct contract requirements.",
+        "Identifies gaps, exclusions, assumptions, and interfaces.",
+        "Uses accurate references and calculations.",
+        "Documents findings in a clear, organized format.",
+        "Provides a reasoned recommendation without exceeding authority."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "02.2",
+      "categoryCode": "02",
+      "category": "Preconstruction & Estimating",
+      "title": "Specification Navigation",
+      "objective": "Locate and interpret material, installation, submittal, quality, testing, mock-up, warranty, and closeout requirements.",
+      "qualifiedPersonnel": "Project Manager, Project Engineer, Estimator, Preconstruction Manager, or Specifications Coordinator.",
+      "discussionQuestions": [
+        "Where are the governing requirements found in the drawings and specifications?",
+        "How do you identify scope gaps, exclusions, assumptions, and trade interfaces?",
+        "What information must be confirmed before pricing or award?",
+        "How are addenda, clarifications, and revisions incorporated?",
+        "What documentation supports a complete and defensible recommendation?"
+      ],
+      "referenceDocuments": [
+        "Current project drawings and specifications",
+        "Bid packages, proposals, addenda, and GMP clarifications",
+        "Company estimating, buyout, and scope review templates",
+        "Relevant project estimate or bid comparison"
+      ],
+      "practicalExercise": "Review three trade specification sections and identify products, submittals, installation requirements, testing, mock-ups, warranties, and potential scope gaps.",
+      "submissionRequirements": "Specification review worksheets; section/page references; requirements summary; scope/coordination concerns.",
+      "evaluationCriteria": [
+        "Finds and interprets the correct contract requirements.",
+        "Identifies gaps, exclusions, assumptions, and interfaces.",
+        "Uses accurate references and calculations.",
+        "Documents findings in a clear, organized format.",
+        "Provides a reasoned recommendation without exceeding authority."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "02.3",
+      "categoryCode": "02",
+      "category": "Preconstruction & Estimating",
+      "title": "Scope of Work Development",
+      "objective": "Develop a complete subcontractor scope using drawings, specifications, project requirements, and trade interfaces.",
+      "qualifiedPersonnel": "Project Manager, Preconstruction Manager, Estimator, Senior Project Manager, or Procurement Manager.",
+      "discussionQuestions": [
+        "Where are the governing requirements found in the drawings and specifications?",
+        "How do you identify scope gaps, exclusions, assumptions, and trade interfaces?",
+        "What information must be confirmed before pricing or award?",
+        "How are addenda, clarifications, and revisions incorporated?",
+        "What documentation supports a complete and defensible recommendation?"
+      ],
+      "referenceDocuments": [
+        "Current project drawings and specifications",
+        "Bid packages, proposals, addenda, and GMP clarifications",
+        "Company estimating, buyout, and scope review templates",
+        "Relevant project estimate or bid comparison"
+      ],
+      "practicalExercise": "Review an assigned trade package and draft inclusions, exclusions, clarifications, coordination responsibilities, temporary work, testing, and closeout obligations.",
+      "submissionRequirements": "Draft scope exhibit; drawing/specification references; inclusion/exclusion checklist; trade overlap and gap list.",
+      "evaluationCriteria": [
+        "Finds and interprets the correct contract requirements.",
+        "Identifies gaps, exclusions, assumptions, and interfaces.",
+        "Uses accurate references and calculations.",
+        "Documents findings in a clear, organized format.",
+        "Provides a reasoned recommendation without exceeding authority."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "02.4",
+      "categoryCode": "02",
+      "category": "Preconstruction & Estimating",
+      "title": "Subcontractor Bid Review",
+      "objective": "Review a subcontractor proposal against contract requirements and identify exclusions, qualifications, gaps, and pricing concerns.",
+      "qualifiedPersonnel": "Estimator, Preconstruction Manager, Project Manager, or Procurement Manager.",
+      "discussionQuestions": [
+        "Where are the governing requirements found in the drawings and specifications?",
+        "How do you identify scope gaps, exclusions, assumptions, and trade interfaces?",
+        "What information must be confirmed before pricing or award?",
+        "How are addenda, clarifications, and revisions incorporated?",
+        "What documentation supports a complete and defensible recommendation?"
+      ],
+      "referenceDocuments": [
+        "Current project drawings and specifications",
+        "Bid packages, proposals, addenda, and GMP clarifications",
+        "Company estimating, buyout, and scope review templates",
+        "Relevant project estimate or bid comparison"
+      ],
+      "practicalExercise": "Review a trade proposal against drawings, specifications, bid scope, addenda, and GMP clarifications; develop qualifying questions.",
+      "submissionRequirements": "Bid review checklist; marked-up proposal; scope gap list; qualifying questions; findings summary.",
+      "evaluationCriteria": [
+        "Finds and interprets the correct contract requirements.",
+        "Identifies gaps, exclusions, assumptions, and interfaces.",
+        "Uses accurate references and calculations.",
+        "Documents findings in a clear, organized format.",
+        "Provides a reasoned recommendation without exceeding authority."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "02.5",
+      "categoryCode": "02",
+      "category": "Preconstruction & Estimating",
+      "title": "Bid Leveling",
+      "objective": "Compare subcontractor bids on an equivalent scope basis and document pricing and scope differences.",
+      "qualifiedPersonnel": "Estimator, Preconstruction Manager, Project Manager, or Procurement Manager.",
+      "discussionQuestions": [
+        "Where are the governing requirements found in the drawings and specifications?",
+        "How do you identify scope gaps, exclusions, assumptions, and trade interfaces?",
+        "What information must be confirmed before pricing or award?",
+        "How are addenda, clarifications, and revisions incorporated?",
+        "What documentation supports a complete and defensible recommendation?"
+      ],
+      "referenceDocuments": [
+        "Current project drawings and specifications",
+        "Bid packages, proposals, addenda, and GMP clarifications",
+        "Company estimating, buyout, and scope review templates",
+        "Relevant project estimate or bid comparison"
+      ],
+      "practicalExercise": "Compare at least two proposals; identify base bid differences, exclusions, allowances, alternates, missing scope, and clarifications; make reasonable leveling adjustments.",
+      "submissionRequirements": "Bid leveling spreadsheet; proposal difference summary; clarification list; award comparison recommendation.",
+      "evaluationCriteria": [
+        "Finds and interprets the correct contract requirements.",
+        "Identifies gaps, exclusions, assumptions, and interfaces.",
+        "Uses accurate references and calculations.",
+        "Documents findings in a clear, organized format.",
+        "Provides a reasoned recommendation without exceeding authority."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "03.1",
+      "categoryCode": "03",
+      "category": "Subcontractor Procurement & Contract Administration",
+      "title": "Insurance & Bonding Requirements",
+      "objective": "Understand subcontract insurance and bonding requirements and identify missing or inconsistent compliance documentation.",
+      "qualifiedPersonnel": "Risk Manager, Contract Administrator, Project Manager, Insurance Coordinator, or Procurement Manager.",
+      "discussionQuestions": [
+        "What contract, statutory, or company requirements apply?",
+        "What documentation must be received and verified before proceeding?",
+        "What common deficiencies or commercial risks should be identified?",
+        "Who has authority to review, approve, or execute the transaction?",
+        "How should exceptions and unresolved issues be documented and escalated?"
+      ],
+      "referenceDocuments": [
+        "Executed or draft subcontract agreement and scope exhibit",
+        "Owner contract flow-down requirements, as applicable",
+        "Company procurement, risk, insurance, and payment procedures",
+        "Sample forms and supporting subcontractor documentation"
+      ],
+      "practicalExercise": "Compare a sample certificate, endorsements, and bond package against subcontract requirements; identify deficiencies for follow-up.",
+      "submissionRequirements": "Insurance compliance checklist; marked-up certificate/endorsements; deficiency list; bonding summary.",
+      "evaluationCriteria": [
+        "Understands applicable contract and company requirements.",
+        "Identifies missing, inconsistent, or unsupported information.",
+        "Maintains accurate calculations and documentation.",
+        "Recognizes legal, financial, insurance, and contractual risk.",
+        "Knows when to refer matters to authorized personnel."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "03.2",
+      "categoryCode": "03",
+      "category": "Subcontractor Procurement & Contract Administration",
+      "title": "Lien Waivers & Releases",
+      "objective": "Understand lien waiver types, payment periods, lower-tier documentation, and the relationship between payment and lien rights.",
+      "qualifiedPersonnel": "Project Accountant, Accounts Payable Representative, Project Manager, or Contract Administrator.",
+      "discussionQuestions": [
+        "What contract, statutory, or company requirements apply?",
+        "What documentation must be received and verified before proceeding?",
+        "What common deficiencies or commercial risks should be identified?",
+        "Who has authority to review, approve, or execute the transaction?",
+        "How should exceptions and unresolved issues be documented and escalated?"
+      ],
+      "referenceDocuments": [
+        "Executed or draft subcontract agreement and scope exhibit",
+        "Owner contract flow-down requirements, as applicable",
+        "Company procurement, risk, insurance, and payment procedures",
+        "Sample forms and supporting subcontractor documentation"
+      ],
+      "practicalExercise": "Review a sample pay application and waivers; compare amounts and periods; identify missing lower-tier waivers and incomplete documents.",
+      "submissionRequirements": "Waiver review checklist; marked-up waivers; missing-document list; sample tracking log.",
+      "evaluationCriteria": [
+        "Understands applicable contract and company requirements.",
+        "Identifies missing, inconsistent, or unsupported information.",
+        "Maintains accurate calculations and documentation.",
+        "Recognizes legal, financial, insurance, and contractual risk.",
+        "Knows when to refer matters to authorized personnel."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "03.3",
+      "categoryCode": "03",
+      "category": "Subcontractor Procurement & Contract Administration",
+      "title": "Subcontract Negotiation",
+      "objective": "Understand how scope, schedule, pricing, insurance, payment terms, and contract conditions are resolved before execution.",
+      "qualifiedPersonnel": "Project Manager, Senior Project Manager, Project Executive, Procurement Manager, or Contract Administrator.",
+      "discussionQuestions": [
+        "What contract, statutory, or company requirements apply?",
+        "What documentation must be received and verified before proceeding?",
+        "What common deficiencies or commercial risks should be identified?",
+        "Who has authority to review, approve, or execute the transaction?",
+        "How should exceptions and unresolved issues be documented and escalated?"
+      ],
+      "referenceDocuments": [
+        "Executed or draft subcontract agreement and scope exhibit",
+        "Owner contract flow-down requirements, as applicable",
+        "Company procurement, risk, insurance, and payment procedures",
+        "Sample forms and supporting subcontractor documentation"
+      ],
+      "practicalExercise": "Compare a draft subcontract with a proposal; identify conflicts and prepare negotiation items and clarification language; participate in a supervised mock negotiation or observation.",
+      "submissionRequirements": "Subcontract review checklist; negotiation item list; draft clarifications; unresolved item summary.",
+      "evaluationCriteria": [
+        "Understands applicable contract and company requirements.",
+        "Identifies missing, inconsistent, or unsupported information.",
+        "Maintains accurate calculations and documentation.",
+        "Recognizes legal, financial, insurance, and contractual risk.",
+        "Knows when to refer matters to authorized personnel."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "03.4",
+      "categoryCode": "03",
+      "category": "Subcontractor Procurement & Contract Administration",
+      "title": "Subcontractor Pay Applications",
+      "objective": "Review subcontractor payment applications, schedule of values, progress, stored materials, retainage, and backup.",
+      "qualifiedPersonnel": "Project Manager, Project Engineer, Project Accountant, Accounts Payable Representative, or Cost Manager.",
+      "discussionQuestions": [
+        "What contract, statutory, or company requirements apply?",
+        "What documentation must be received and verified before proceeding?",
+        "What common deficiencies or commercial risks should be identified?",
+        "Who has authority to review, approve, or execute the transaction?",
+        "How should exceptions and unresolved issues be documented and escalated?"
+      ],
+      "referenceDocuments": [
+        "Executed or draft subcontract agreement and scope exhibit",
+        "Owner contract flow-down requirements, as applicable",
+        "Company procurement, risk, insurance, and payment procedures",
+        "Sample forms and supporting subcontractor documentation"
+      ],
+      "practicalExercise": "Review a sample pay application; verify math, progress, stored materials, retainage, approved changes, and lien waiver documentation.",
+      "submissionRequirements": "Pay application checklist; marked-up application; calculation worksheet; discrepancy and missing-document list.",
+      "evaluationCriteria": [
+        "Understands applicable contract and company requirements.",
+        "Identifies missing, inconsistent, or unsupported information.",
+        "Maintains accurate calculations and documentation.",
+        "Recognizes legal, financial, insurance, and contractual risk.",
+        "Knows when to refer matters to authorized personnel."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "03.5",
+      "categoryCode": "03",
+      "category": "Subcontractor Procurement & Contract Administration",
+      "title": "Subcontractor Qualification",
+      "objective": "Evaluate subcontractor experience, safety, financial capacity, staffing, insurance, bonding, and resources before award.",
+      "qualifiedPersonnel": "Preconstruction Manager, Project Manager, Procurement Manager, Risk Manager, Safety Manager, or Project Executive.",
+      "discussionQuestions": [
+        "What contract, statutory, or company requirements apply?",
+        "What documentation must be received and verified before proceeding?",
+        "What common deficiencies or commercial risks should be identified?",
+        "Who has authority to review, approve, or execute the transaction?",
+        "How should exceptions and unresolved issues be documented and escalated?"
+      ],
+      "referenceDocuments": [
+        "Executed or draft subcontract agreement and scope exhibit",
+        "Owner contract flow-down requirements, as applicable",
+        "Company procurement, risk, insurance, and payment procedures",
+        "Sample forms and supporting subcontractor documentation"
+      ],
+      "practicalExercise": "Review a sample prequalification package; assess references, project history, safety, insurance, bonding, staffing, workload, and missing information.",
+      "submissionRequirements": "Qualification checklist; strengths/concerns summary; missing information list; recommendation for further review.",
+      "evaluationCriteria": [
+        "Understands applicable contract and company requirements.",
+        "Identifies missing, inconsistent, or unsupported information.",
+        "Maintains accurate calculations and documentation.",
+        "Recognizes legal, financial, insurance, and contractual risk.",
+        "Knows when to refer matters to authorized personnel."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "05.1",
+      "categoryCode": "05",
+      "category": "Superintendent & Field Operations",
+      "title": "Superintendent Daily Reports",
+      "objective": "Document daily field activities, manpower, weather, deliveries, inspections, delays, visitors, and significant events.",
+      "qualifiedPersonnel": "Superintendent, General Superintendent, Assistant Superintendent, or Field Operations Manager.",
+      "discussionQuestions": [
+        "What is the expected field process and who is responsible?",
+        "How does the activity affect access, manpower, safety, quality, and schedule?",
+        "What information should be documented and where is it maintained?",
+        "What common field conflicts or constraints should be anticipated?",
+        "When should an issue be escalated to the superintendent or project manager?"
+      ],
+      "referenceDocuments": [
+        "Current project schedule and lookahead",
+        "Site logistics plan and relevant drawings",
+        "Company field procedures and Procore logs",
+        "Relevant field reports, photos, and coordination records"
+      ],
+      "practicalExercise": "Observe field activities or review a representative day; prepare a daily report with manpower, work areas, deliveries, equipment, inspections, delays, and photographs.",
+      "submissionRequirements": "Completed sample daily report; supporting field notes/photos; follow-up item list.",
+      "evaluationCriteria": [
+        "Demonstrates practical understanding of field operations.",
+        "Identifies schedule, access, manpower, and trade constraints.",
+        "Documents observations accurately and objectively.",
+        "Recognizes safety and quality implications.",
+        "Communicates issues and follow-up actions appropriately."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "05.2",
+      "categoryCode": "05",
+      "category": "Superintendent & Field Operations",
+      "title": "Weekly Subcontractor Coordination",
+      "objective": "Understand weekly coordination of subcontractors, manpower, work areas, deliveries, conflicts, and upcoming activities.",
+      "qualifiedPersonnel": "Superintendent, General Superintendent, Assistant Superintendent, or Field Operations Manager.",
+      "discussionQuestions": [
+        "What is the expected field process and who is responsible?",
+        "How does the activity affect access, manpower, safety, quality, and schedule?",
+        "What information should be documented and where is it maintained?",
+        "What common field conflicts or constraints should be anticipated?",
+        "When should an issue be escalated to the superintendent or project manager?"
+      ],
+      "referenceDocuments": [
+        "Current project schedule and lookahead",
+        "Site logistics plan and relevant drawings",
+        "Company field procedures and Procore logs",
+        "Relevant field reports, photos, and coordination records"
+      ],
+      "practicalExercise": "Attend a coordination meeting; review upcoming work, manpower, access, deliveries, trade stacking, and action items; document decisions.",
+      "submissionRequirements": "Meeting notes; action item log; schedule/field conflict list; follow-up summary.",
+      "evaluationCriteria": [
+        "Demonstrates practical understanding of field operations.",
+        "Identifies schedule, access, manpower, and trade constraints.",
+        "Documents observations accurately and objectively.",
+        "Recognizes safety and quality implications.",
+        "Communicates issues and follow-up actions appropriately."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "05.3",
+      "categoryCode": "05",
+      "category": "Superintendent & Field Operations",
+      "title": "Site Logistics",
+      "objective": "Understand site access, deliveries, laydown, storage, equipment routes, temporary facilities, traffic, and pedestrian controls.",
+      "qualifiedPersonnel": "Superintendent, General Superintendent, Site Logistics Manager, or Field Operations Manager.",
+      "discussionQuestions": [
+        "What is the expected field process and who is responsible?",
+        "How does the activity affect access, manpower, safety, quality, and schedule?",
+        "What information should be documented and where is it maintained?",
+        "What common field conflicts or constraints should be anticipated?",
+        "When should an issue be escalated to the superintendent or project manager?"
+      ],
+      "referenceDocuments": [
+        "Current project schedule and lookahead",
+        "Site logistics plan and relevant drawings",
+        "Company field procedures and Procore logs",
+        "Relevant field reports, photos, and coordination records"
+      ],
+      "practicalExercise": "Review the logistics plan and complete a supervised site walk; mark access, laydown, routes, temporary facilities, equipment constraints, and improvement opportunities.",
+      "submissionRequirements": "Marked-up logistics plan; site observation checklist; conflict list; recommended improvements.",
+      "evaluationCriteria": [
+        "Demonstrates practical understanding of field operations.",
+        "Identifies schedule, access, manpower, and trade constraints.",
+        "Documents observations accurately and objectively.",
+        "Recognizes safety and quality implications.",
+        "Communicates issues and follow-up actions appropriately."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "05.4",
+      "categoryCode": "05",
+      "category": "Superintendent & Field Operations",
+      "title": "Site Documentation",
+      "objective": "Create accurate field records using photographs, notes, inspection records, delivery tickets, and deficiency documentation.",
+      "qualifiedPersonnel": "Superintendent, Assistant Superintendent, Project Engineer, Project Manager, or Quality Control Manager.",
+      "discussionQuestions": [
+        "What is the expected field process and who is responsible?",
+        "How does the activity affect access, manpower, safety, quality, and schedule?",
+        "What information should be documented and where is it maintained?",
+        "What common field conflicts or constraints should be anticipated?",
+        "When should an issue be escalated to the superintendent or project manager?"
+      ],
+      "referenceDocuments": [
+        "Current project schedule and lookahead",
+        "Site logistics plan and relevant drawings",
+        "Company field procedures and Procore logs",
+        "Relevant field reports, photos, and coordination records"
+      ],
+      "practicalExercise": "Complete a supervised documentation exercise with labeled photographs, field notes, a sample deficiency record, and organized project records.",
+      "submissionRequirements": "Photo log; field observation notes; sample deficiency record; documentation checklist.",
+      "evaluationCriteria": [
+        "Demonstrates practical understanding of field operations.",
+        "Identifies schedule, access, manpower, and trade constraints.",
+        "Documents observations accurately and objectively.",
+        "Recognizes safety and quality implications.",
+        "Communicates issues and follow-up actions appropriately."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "05.5",
+      "categoryCode": "05",
+      "category": "Superintendent & Field Operations",
+      "title": "Construction Sequencing",
+      "objective": "Understand work sequencing, predecessor activities, inspections, material lead times, trade interfaces, and schedule impacts.",
+      "qualifiedPersonnel": "Superintendent, General Superintendent, Project Manager, Scheduler, or Field Operations Manager.",
+      "discussionQuestions": [
+        "What is the expected field process and who is responsible?",
+        "How does the activity affect access, manpower, safety, quality, and schedule?",
+        "What information should be documented and where is it maintained?",
+        "What common field conflicts or constraints should be anticipated?",
+        "When should an issue be escalated to the superintendent or project manager?"
+      ],
+      "referenceDocuments": [
+        "Current project schedule and lookahead",
+        "Site logistics plan and relevant drawings",
+        "Company field procedures and Procore logs",
+        "Relevant field reports, photos, and coordination records"
+      ],
+      "practicalExercise": "Develop a logical sequence for a project area or phase; identify predecessors, inspections, long-lead items, and trade stacking concerns.",
+      "submissionRequirements": "Marked-up schedule or sequencing worksheet; predecessor/inspection list; coordination concerns; sequence explanation.",
+      "evaluationCriteria": [
+        "Demonstrates practical understanding of field operations.",
+        "Identifies schedule, access, manpower, and trade constraints.",
+        "Documents observations accurately and objectively.",
+        "Recognizes safety and quality implications.",
+        "Communicates issues and follow-up actions appropriately."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "06.1",
+      "categoryCode": "06",
+      "category": "Safety & Risk Management",
+      "title": "Job Hazard Analysis (JHA)",
+      "objective": "Understand how task steps, hazards, consequences, and controls are identified before work begins.",
+      "qualifiedPersonnel": "Safety Manager, Site Safety Manager, Safety Coordinator, Superintendent, or designated competent person.",
+      "discussionQuestions": [
+        "What hazards and applicable requirements are associated with this activity?",
+        "What controls are required and who is qualified to determine them?",
+        "How are conditions communicated, documented, and corrected?",
+        "What changes in conditions require reassessment or escalation?",
+        "What are the limits of an intern's role and authority?"
+      ],
+      "referenceDocuments": [
+        "Company safety manual and project-specific safety plan",
+        "Applicable OSHA construction standards",
+        "Relevant JHAs, inspection forms, and safety procedures",
+        "Manufacturer instructions or activity-specific documents, as applicable"
+      ],
+      "practicalExercise": "Develop a draft JHA for a representative activity; break it into steps, identify hazards, and propose controls using the hierarchy of controls.",
+      "submissionRequirements": "Draft JHA; hazard/control list; applicable safety references; evaluator review notes.",
+      "evaluationCriteria": [
+        "Recognizes relevant hazards and requirements.",
+        "Identifies reasonable controls and escalation steps.",
+        "Uses accurate safety references.",
+        "Documents observations factually.",
+        "Understands that regulated functions require separate training/designation."
+      ],
+      "safetyNote": "Safety-related qualification does not replace required OSHA training, competent-person designation, or other legally required qualifications. Interns must not independently authorize or perform regulated safety functions.",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "06.2",
+      "categoryCode": "06",
+      "category": "Safety & Risk Management",
+      "title": "Fall Protection",
+      "objective": "Recognize fall exposures, understand protective systems and applicable requirements, and know reporting and escalation procedures.",
+      "qualifiedPersonnel": "Safety Manager, Site Safety Manager, Fall Protection Competent Person, or designated safety professional.",
+      "discussionQuestions": [
+        "What hazards and applicable requirements are associated with this activity?",
+        "What controls are required and who is qualified to determine them?",
+        "How are conditions communicated, documented, and corrected?",
+        "What changes in conditions require reassessment or escalation?",
+        "What are the limits of an intern's role and authority?"
+      ],
+      "referenceDocuments": [
+        "Company safety manual and project-specific safety plan",
+        "Applicable OSHA construction standards",
+        "Relevant JHAs, inspection forms, and safety procedures",
+        "Manufacturer instructions or activity-specific documents, as applicable"
+      ],
+      "practicalExercise": "Under qualified supervision, walk the site and identify leading edges, openings, elevated work, protective measures, and potential deficiencies.",
+      "submissionRequirements": "Fall hazard checklist; marked-up plan/photos; protective measure summary; reporting/escalation explanation.",
+      "evaluationCriteria": [
+        "Recognizes relevant hazards and requirements.",
+        "Identifies reasonable controls and escalation steps.",
+        "Uses accurate safety references.",
+        "Documents observations factually.",
+        "Understands that regulated functions require separate training/designation."
+      ],
+      "safetyNote": "Safety-related qualification does not replace required OSHA training, competent-person designation, or other legally required qualifications. Interns must not independently authorize or perform regulated safety functions.",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "06.3",
+      "categoryCode": "06",
+      "category": "Safety & Risk Management",
+      "title": "OSHA Construction Compliance",
+      "objective": "Understand the structure of OSHA construction requirements and how they relate to company and project safety procedures.",
+      "qualifiedPersonnel": "Safety Manager, Site Safety Manager, Safety Coordinator, or qualified safety professional.",
+      "discussionQuestions": [
+        "What hazards and applicable requirements are associated with this activity?",
+        "What controls are required and who is qualified to determine them?",
+        "How are conditions communicated, documented, and corrected?",
+        "What changes in conditions require reassessment or escalation?",
+        "What are the limits of an intern's role and authority?"
+      ],
+      "referenceDocuments": [
+        "Company safety manual and project-specific safety plan",
+        "Applicable OSHA construction standards",
+        "Relevant JHAs, inspection forms, and safety procedures",
+        "Manufacturer instructions or activity-specific documents, as applicable"
+      ],
+      "practicalExercise": "Review scenarios involving PPE, housekeeping, falls, electrical safety, excavation, and material handling; locate applicable requirements and controls.",
+      "submissionRequirements": "OSHA compliance worksheet; standard references; scenario responses; escalation/corrective action summary.",
+      "evaluationCriteria": [
+        "Recognizes relevant hazards and requirements.",
+        "Identifies reasonable controls and escalation steps.",
+        "Uses accurate safety references.",
+        "Documents observations factually.",
+        "Understands that regulated functions require separate training/designation."
+      ],
+      "safetyNote": "Safety-related qualification does not replace required OSHA training, competent-person designation, or other legally required qualifications. Interns must not independently authorize or perform regulated safety functions.",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "06.4",
+      "categoryCode": "06",
+      "category": "Safety & Risk Management",
+      "title": "Incident Reporting",
+      "objective": "Understand prompt reporting, factual documentation, investigation, corrective actions, and escalation of incidents and near misses.",
+      "qualifiedPersonnel": "Safety Manager, Site Safety Manager, Safety Coordinator, or designated incident investigation personnel.",
+      "discussionQuestions": [
+        "What hazards and applicable requirements are associated with this activity?",
+        "What controls are required and who is qualified to determine them?",
+        "How are conditions communicated, documented, and corrected?",
+        "What changes in conditions require reassessment or escalation?",
+        "What are the limits of an intern's role and authority?"
+      ],
+      "referenceDocuments": [
+        "Company safety manual and project-specific safety plan",
+        "Applicable OSHA construction standards",
+        "Relevant JHAs, inspection forms, and safety procedures",
+        "Manufacturer instructions or activity-specific documents, as applicable"
+      ],
+      "practicalExercise": "Use a hypothetical incident scenario to prepare a factual report, identify notifications and supporting records, and propose corrective actions for review.",
+      "submissionRequirements": "Sample incident report; notification list; supporting documentation checklist; corrective action summary.",
+      "evaluationCriteria": [
+        "Recognizes relevant hazards and requirements.",
+        "Identifies reasonable controls and escalation steps.",
+        "Uses accurate safety references.",
+        "Documents observations factually.",
+        "Understands that regulated functions require separate training/designation."
+      ],
+      "safetyNote": "Safety-related qualification does not replace required OSHA training, competent-person designation, or other legally required qualifications. Interns must not independently authorize or perform regulated safety functions.",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "06.5",
+      "categoryCode": "06",
+      "category": "Safety & Risk Management",
+      "title": "Hazard Recognition",
+      "objective": "Identify common construction hazards, understand potential consequences, and report or escalate unsafe conditions.",
+      "qualifiedPersonnel": "Safety Manager, Site Safety Manager, Safety Coordinator, Superintendent, or designated competent person.",
+      "discussionQuestions": [
+        "What hazards and applicable requirements are associated with this activity?",
+        "What controls are required and who is qualified to determine them?",
+        "How are conditions communicated, documented, and corrected?",
+        "What changes in conditions require reassessment or escalation?",
+        "What are the limits of an intern's role and authority?"
+      ],
+      "referenceDocuments": [
+        "Company safety manual and project-specific safety plan",
+        "Applicable OSHA construction standards",
+        "Relevant JHAs, inspection forms, and safety procedures",
+        "Manufacturer instructions or activity-specific documents, as applicable"
+      ],
+      "practicalExercise": "Complete a supervised site walk and document at least ten hazards where available, including location, consequence, proposed control, and notification path.",
+      "submissionRequirements": "Hazard checklist; photographs/marked-up plan; hazard descriptions; proposed controls and reporting path.",
+      "evaluationCriteria": [
+        "Recognizes relevant hazards and requirements.",
+        "Identifies reasonable controls and escalation steps.",
+        "Uses accurate safety references.",
+        "Documents observations factually.",
+        "Understands that regulated functions require separate training/designation."
+      ],
+      "safetyNote": "Safety-related qualification does not replace required OSHA training, competent-person designation, or other legally required qualifications. Interns must not independently authorize or perform regulated safety functions.",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "07.1",
+      "categoryCode": "07",
+      "category": "Financial Management & Business Operations",
+      "title": "Project Budget Development",
+      "objective": "Understand project budget structure and the relationship between estimate, buyout, commitments, actual costs, forecast, and change orders.",
+      "qualifiedPersonnel": "Project Manager, Senior Project Manager, Project Executive, Estimator, or Cost Manager.",
+      "discussionQuestions": [
+        "How is the information calculated, organized, and reported?",
+        "What assumptions and source documents support the numbers?",
+        "How do schedule, procurement, billing, and commitments affect the result?",
+        "What variances or warning signs should be identified?",
+        "Who reviews and approves financial decisions or changes?"
+      ],
+      "referenceDocuments": [
+        "Project estimate, approved budget, and cost reports",
+        "Owner contract and subcontract payment provisions",
+        "Company financial procedures and logs",
+        "Relevant schedules, change logs, and supporting cost records"
+      ],
+      "practicalExercise": "Review a representative estimate and budget; compare estimate to buyout, identify cost codes and allowances, and summarize variances.",
+      "submissionRequirements": "Budget review worksheet; cost code summary; estimate/commitment comparison; variance questions.",
+      "evaluationCriteria": [
+        "Understands relevant budget or financial concepts.",
+        "Uses accurate calculations and source information.",
+        "Identifies assumptions, variances, and potential exposure.",
+        "Explains effects on project cost, cash flow, or duration.",
+        "Recognizes approval and reporting responsibilities."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "07.2",
+      "categoryCode": "07",
+      "category": "Financial Management & Business Operations",
+      "title": "Cash Flow Management",
+      "objective": "Understand project cash inflows and outflows and the effects of billing, collections, payments, retainage, procurement, and schedule.",
+      "qualifiedPersonnel": "Project Executive, Project Manager, Project Accountant, Controller, or Cost Manager.",
+      "discussionQuestions": [
+        "How is the information calculated, organized, and reported?",
+        "What assumptions and source documents support the numbers?",
+        "How do schedule, procurement, billing, and commitments affect the result?",
+        "What variances or warning signs should be identified?",
+        "Who reviews and approves financial decisions or changes?"
+      ],
+      "referenceDocuments": [
+        "Project estimate, approved budget, and cost reports",
+        "Owner contract and subcontract payment provisions",
+        "Company financial procedures and logs",
+        "Relevant schedules, change logs, and supporting cost records"
+      ],
+      "practicalExercise": "Prepare a simplified monthly cash flow projection using owner billings, subcontractor payments, retainage, and major purchases; identify potential shortfalls.",
+      "submissionRequirements": "Cash flow worksheet; monthly inflow/outflow summary; potential cash concern list; explanatory summary.",
+      "evaluationCriteria": [
+        "Understands relevant budget or financial concepts.",
+        "Uses accurate calculations and source information.",
+        "Identifies assumptions, variances, and potential exposure.",
+        "Explains effects on project cost, cash flow, or duration.",
+        "Recognizes approval and reporting responsibilities."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "07.3",
+      "categoryCode": "07",
+      "category": "Financial Management & Business Operations",
+      "title": "Contingency Management",
+      "objective": "Understand contingency, distinguish it from allowances and buyout savings, and track potential exposures and approved uses.",
+      "qualifiedPersonnel": "Project Manager, Senior Project Manager, Project Executive, Cost Manager, or Controller.",
+      "discussionQuestions": [
+        "How is the information calculated, organized, and reported?",
+        "What assumptions and source documents support the numbers?",
+        "How do schedule, procurement, billing, and commitments affect the result?",
+        "What variances or warning signs should be identified?",
+        "Who reviews and approves financial decisions or changes?"
+      ],
+      "referenceDocuments": [
+        "Project estimate, approved budget, and cost reports",
+        "Owner contract and subcontract payment provisions",
+        "Company financial procedures and logs",
+        "Relevant schedules, change logs, and supporting cost records"
+      ],
+      "practicalExercise": "Review a sample contingency log and hypothetical exposures; prepare a sample request, update an approved draw, and calculate remaining balance.",
+      "submissionRequirements": "Contingency worksheet; sample request; exposure summary; updated balance calculation.",
+      "evaluationCriteria": [
+        "Understands relevant budget or financial concepts.",
+        "Uses accurate calculations and source information.",
+        "Identifies assumptions, variances, and potential exposure.",
+        "Explains effects on project cost, cash flow, or duration.",
+        "Recognizes approval and reporting responsibilities."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "07.4",
+      "categoryCode": "07",
+      "category": "Financial Management & Business Operations",
+      "title": "Owner Billing",
+      "objective": "Understand owner payment applications, schedule of values, percentage complete, stored materials, change orders, retainage, and backup.",
+      "qualifiedPersonnel": "Project Manager, Project Accountant, Project Executive, or Cost Manager.",
+      "discussionQuestions": [
+        "How is the information calculated, organized, and reported?",
+        "What assumptions and source documents support the numbers?",
+        "How do schedule, procurement, billing, and commitments affect the result?",
+        "What variances or warning signs should be identified?",
+        "Who reviews and approves financial decisions or changes?"
+      ],
+      "referenceDocuments": [
+        "Project estimate, approved budget, and cost reports",
+        "Owner contract and subcontract payment provisions",
+        "Company financial procedures and logs",
+        "Relevant schedules, change logs, and supporting cost records"
+      ],
+      "practicalExercise": "Prepare a simplified billing worksheet; calculate progress and retainage, include an approved change, and identify required backup.",
+      "submissionRequirements": "Sample payment application/worksheet; supporting calculations; stored material checklist; missing backup list.",
+      "evaluationCriteria": [
+        "Understands relevant budget or financial concepts.",
+        "Uses accurate calculations and source information.",
+        "Identifies assumptions, variances, and potential exposure.",
+        "Explains effects on project cost, cash flow, or duration.",
+        "Recognizes approval and reporting responsibilities."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "07.5",
+      "categoryCode": "07",
+      "category": "Financial Management & Business Operations",
+      "title": "General Conditions",
+      "objective": "Understand general conditions costs and how staffing, temporary facilities, utilities, equipment, logistics, and project duration affect the budget.",
+      "qualifiedPersonnel": "Project Manager, Project Executive, Superintendent, Cost Manager, or Preconstruction Manager.",
+      "discussionQuestions": [
+        "How is the information calculated, organized, and reported?",
+        "What assumptions and source documents support the numbers?",
+        "How do schedule, procurement, billing, and commitments affect the result?",
+        "What variances or warning signs should be identified?",
+        "Who reviews and approves financial decisions or changes?"
+      ],
+      "referenceDocuments": [
+        "Project estimate, approved budget, and cost reports",
+        "Owner contract and subcontract payment provisions",
+        "Company financial procedures and logs",
+        "Relevant schedules, change logs, and supporting cost records"
+      ],
+      "practicalExercise": "Review a sample general conditions budget; identify categories and duration assumptions; evaluate a hypothetical schedule extension impact.",
+      "submissionRequirements": "General conditions worksheet; cost category summary; budget/projected comparison; duration impact calculation.",
+      "evaluationCriteria": [
+        "Understands relevant budget or financial concepts.",
+        "Uses accurate calculations and source information.",
+        "Identifies assumptions, variances, and potential exposure.",
+        "Explains effects on project cost, cash flow, or duration.",
+        "Recognizes approval and reporting responsibilities."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "08.1",
+      "categoryCode": "08",
+      "category": "Leadership & Professional Development",
+      "title": "Professional Communication",
+      "objective": "Communicate clearly and professionally with project teams, subcontractors, owners, design professionals, and other stakeholders.",
+      "qualifiedPersonnel": "Project Manager, Project Executive, Superintendent, Human Resources Representative, or Department Manager.",
+      "discussionQuestions": [
+        "What does effective performance look like in this situation?",
+        "How should the participant communicate with different stakeholders?",
+        "What behaviors build trust, accountability, and professional credibility?",
+        "When should an issue be elevated to a supervisor or manager?",
+        "What feedback and next steps would support continued development?"
+      ],
+      "referenceDocuments": [
+        "Company values, policies, and professional expectations",
+        "Project organization chart and communication matrix",
+        "Relevant project correspondence and meeting records",
+        "Career development resources and job descriptions"
+      ],
+      "practicalExercise": "Draft a subcontractor email, prepare a short project update, and participate in a supervised mock conversation about a project issue.",
+      "submissionRequirements": "Draft email; written project update; evaluator feedback; self-assessment.",
+      "evaluationCriteria": [
+        "Communicates clearly and professionally.",
+        "Demonstrates sound judgment, respect, and accountability.",
+        "Considers stakeholder perspectives.",
+        "Identifies appropriate escalation and follow-through.",
+        "Reflects on feedback and identifies development opportunities."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "08.2",
+      "categoryCode": "08",
+      "category": "Leadership & Professional Development",
+      "title": "Conflict Resolution",
+      "objective": "Address disagreements professionally, understand multiple perspectives, use facts, and develop practical solutions.",
+      "qualifiedPersonnel": "Project Manager, Superintendent, Project Executive, Human Resources Representative, or Department Manager.",
+      "discussionQuestions": [
+        "What does effective performance look like in this situation?",
+        "How should the participant communicate with different stakeholders?",
+        "What behaviors build trust, accountability, and professional credibility?",
+        "When should an issue be elevated to a supervisor or manager?",
+        "What feedback and next steps would support continued development?"
+      ],
+      "referenceDocuments": [
+        "Company values, policies, and professional expectations",
+        "Project organization chart and communication matrix",
+        "Relevant project correspondence and meeting records",
+        "Career development resources and job descriptions"
+      ],
+      "practicalExercise": "Analyze a hypothetical subcontractor conflict involving access, sequencing, or scope; prepare a resolution, communication, and escalation path.",
+      "submissionRequirements": "Conflict assessment; proposed resolution; draft communication/agenda; reflection.",
+      "evaluationCriteria": [
+        "Communicates clearly and professionally.",
+        "Demonstrates sound judgment, respect, and accountability.",
+        "Considers stakeholder perspectives.",
+        "Identifies appropriate escalation and follow-through.",
+        "Reflects on feedback and identifies development opportunities."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "08.3",
+      "categoryCode": "08",
+      "category": "Leadership & Professional Development",
+      "title": "Leadership & Accountability",
+      "objective": "Demonstrate ownership, reliability, follow-through, communication, initiative, and accountability for assigned responsibilities.",
+      "qualifiedPersonnel": "Project Executive, Project Manager, Superintendent, General Superintendent, Department Manager, or Human Resources Representative.",
+      "discussionQuestions": [
+        "What does effective performance look like in this situation?",
+        "How should the participant communicate with different stakeholders?",
+        "What behaviors build trust, accountability, and professional credibility?",
+        "When should an issue be elevated to a supervisor or manager?",
+        "What feedback and next steps would support continued development?"
+      ],
+      "referenceDocuments": [
+        "Company values, policies, and professional expectations",
+        "Project organization chart and communication matrix",
+        "Relevant project correspondence and meeting records",
+        "Career development resources and job descriptions"
+      ],
+      "practicalExercise": "Own a small supervised task; plan it, communicate responsibilities and deadlines, track progress, address obstacles, and report completion.",
+      "submissionRequirements": "Task plan/timeline; action tracker; progress updates; final summary and self-assessment.",
+      "evaluationCriteria": [
+        "Communicates clearly and professionally.",
+        "Demonstrates sound judgment, respect, and accountability.",
+        "Considers stakeholder perspectives.",
+        "Identifies appropriate escalation and follow-through.",
+        "Reflects on feedback and identifies development opportunities."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "08.4",
+      "categoryCode": "08",
+      "category": "Leadership & Professional Development",
+      "title": "Client Relations",
+      "objective": "Understand how communication, responsiveness, quality, safety, and follow-through support owner relationships and Brinkmann's reputation.",
+      "qualifiedPersonnel": "Project Executive, Project Manager, Client Relations Representative, Business Development Representative, or Department Manager.",
+      "discussionQuestions": [
+        "What does effective performance look like in this situation?",
+        "How should the participant communicate with different stakeholders?",
+        "What behaviors build trust, accountability, and professional credibility?",
+        "When should an issue be elevated to a supervisor or manager?",
+        "What feedback and next steps would support continued development?"
+      ],
+      "referenceDocuments": [
+        "Company values, policies, and professional expectations",
+        "Project organization chart and communication matrix",
+        "Relevant project correspondence and meeting records",
+        "Career development resources and job descriptions"
+      ],
+      "practicalExercise": "Observe an owner meeting or analyze a hypothetical owner concern; prepare a management-reviewed response and follow-up plan.",
+      "submissionRequirements": "Client concern assessment; draft response/talking points; supporting information list; follow-up plan.",
+      "evaluationCriteria": [
+        "Communicates clearly and professionally.",
+        "Demonstrates sound judgment, respect, and accountability.",
+        "Considers stakeholder perspectives.",
+        "Identifies appropriate escalation and follow-through.",
+        "Reflects on feedback and identifies development opportunities."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    },
+    {
+      "id": "08.5",
+      "categoryCode": "08",
+      "category": "Leadership & Professional Development",
+      "title": "Career Development",
+      "objective": "Understand construction career paths and establish personal development goals based on skills, experiences, and interests.",
+      "qualifiedPersonnel": "Department Manager, Project Executive, Project Manager, Superintendent, Human Resources Representative, or assigned Mentor.",
+      "discussionQuestions": [
+        "What does effective performance look like in this situation?",
+        "How should the participant communicate with different stakeholders?",
+        "What behaviors build trust, accountability, and professional credibility?",
+        "When should an issue be elevated to a supervisor or manager?",
+        "What feedback and next steps would support continued development?"
+      ],
+      "referenceDocuments": [
+        "Company values, policies, and professional expectations",
+        "Project organization chart and communication matrix",
+        "Relevant project correspondence and meeting records",
+        "Career development resources and job descriptions"
+      ],
+      "practicalExercise": "Interview two Brinkmann employees in different roles; compare responsibilities and skills; prepare a one-year development plan and longer-term goals.",
+      "submissionRequirements": "Career discussion worksheet; interview summaries; strengths/development assessment; one-year plan.",
+      "evaluationCriteria": [
+        "Communicates clearly and professionally.",
+        "Demonstrates sound judgment, respect, and accountability.",
+        "Considers stakeholder perspectives.",
+        "Identifies appropriate escalation and follow-through.",
+        "Reflects on feedback and identifies development opportunities."
+      ],
+      "safetyNote": "",
+      "participantAttestation": "I completed the instruction and discussion, reviewed the required reference materials, and completed the practical exercise to the best of my ability. I understand that this qualification does not authorize me to act outside my assigned responsibilities.",
+      "evaluatorAttestation": "I reviewed the participant's work and determined that the recorded outcome accurately reflects the participant's demonstrated understanding and performance."
+    }
+  ],
+  "programGuidelines": [
+    "Meet with qualified personnel to learn the process.",
+    "Discuss the task and review applicable company procedures and project documents.",
+    "Complete the practical exercise using an actual or representative project scenario.",
+    "Submit the required work product for review.",
+    "Complete the participant attestation.",
+    "Obtain approval from an evaluator authorized for the specific task."
+  ],
+  "evaluationOutcomes": [
+    "Not Started",
+    "In Progress",
+    "Submitted",
+    "Qualified / Approved",
+    "Additional Training Required",
+    "Not Evaluated"
+  ],
+  "qualificationBoundary": "Taskbook qualification demonstrates learning and exercise competency only. It does not authorize interns to issue official project documents, approve payments, negotiate or execute contracts, direct subcontractors, make commitments on behalf of Brinkmann, or perform regulated safety functions outside their assigned responsibilities."
+}
